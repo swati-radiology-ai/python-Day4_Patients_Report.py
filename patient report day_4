@@ -1,0 +1,12 @@
+# python-Day4_Patients_Report.py
+"final python day 4 result
+hospital patient report-python
+- python project to generate and analyze hospital patient data.
+  ##Features
+  - Random patient data :Id,Age,Gender,Bp,sugar
+  - calculatee:Total patients,Average Bp,Lowest Bp
+  - outputs report in console
+  ## how to run
+  '''bash
+  python day4_patient_report.py
+
